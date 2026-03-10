@@ -1,0 +1,55 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+.rbc-calendar {
+  background: transparent;
+  color: inherit;
+}
+
+.rbc-toolbar button {
+  border: 1px solid rgb(148 163 184 / 0.4);
+  border-radius: 0.5rem;
+  padding: 0.35rem 0.65rem;
+}
+
+.rbc-toolbar button:hover {
+  background: rgb(59 130 246 / 0.12);
+}
+
+.rbc-event-present,
+.rbc-event-healthy {
+  background: rgb(16 185 129 / 0.2) !important;
+  border: 1px solid rgb(16 185 129 / 0.45) !important;
+  color: rgb(6 95 70) !important;
+}
+
+.rbc-event-absent,
+.rbc-event-risk {
+  background: rgb(244 63 94 / 0.2) !important;
+  border: 1px solid rgb(244 63 94 / 0.45) !important;
+  color: rgb(159 18 57) !important;
+}
+
+.rbc-day-today-custom {
+  background: rgb(59 130 246 / 0.08) !important;
+  box-shadow: inset 0 0 0 1px rgb(59 130 246 / 0.35);
+}
+
+.dark .rbc-month-view,
+.dark .rbc-time-view,
+.dark .rbc-toolbar,
+.dark .rbc-header,
+.dark .rbc-day-bg,
+.dark .rbc-time-content,
+.dark .rbc-time-header-content {
+  border-color: rgb(51 65 85) !important;
+}
+
+.dark .rbc-off-range-bg {
+  background: rgb(15 23 42) !important;
+}
+
+.dark .rbc-today {
+  background: rgb(30 41 59) !important;
+}
